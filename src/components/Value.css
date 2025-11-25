@@ -1,0 +1,111 @@
+.value-section {
+    background-color: var(--bg-color);
+    padding: var(--spacing-xl) 0;
+}
+
+.value-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.value-content {
+    max-width: 500px;
+}
+
+.section-badge {
+    display: inline-block;
+    background: rgba(167, 139, 250, 0.1);
+    color: var(--primary-color);
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--spacing-md);
+    border: 1px solid rgba(167, 139, 250, 0.2);
+    text-transform: uppercase;
+}
+
+.value-content .section-title {
+    text-align: left;
+    font-size: 3rem;
+    line-height: 1.1;
+}
+
+.value-content .section-subtitle {
+    text-align: left;
+    margin: var(--spacing-md) 0;
+}
+
+.value-cta {
+    margin-top: var(--spacing-md);
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+}
+
+.value-card {
+    background: linear-gradient(145deg, rgba(56, 36, 96, 0.2), rgba(14, 11, 20, 0.5));
+    border: 1px solid rgba(167, 139, 250, 0.1);
+    border-radius: 16px;
+    padding: var(--spacing-md);
+    transition: all 0.3s ease;
+}
+
+.value-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-5px);
+    background: linear-gradient(145deg, rgba(56, 36, 96, 0.4), rgba(14, 11, 20, 0.8));
+}
+
+.value-icon {
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-sm);
+    background: rgba(167, 139, 250, 0.1);
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.value-card-title {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-color);
+}
+
+.value-card-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+@media (max-width: 968px) {
+    .value-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .value-content {
+        max-width: 100%;
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .value-content .section-title,
+    .value-content .section-subtitle {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+}
